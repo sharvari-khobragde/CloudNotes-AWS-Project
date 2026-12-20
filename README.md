@@ -17,7 +17,8 @@ The application uses AWS services for application hosting, traffic distribution,
 Add your AWS architecture diagram here:
 
 ```text
-![CodeNotes AWS Architecture](codenotes-architecture.png)
+## 🏗️ AWS Architecture
+[Click here to view AWS Architecture Diagram](cloudnotes-architecture.png)
 ```
 
 ## 🚀 AWS Services Used
