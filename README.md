@@ -13,7 +13,7 @@ https://sharvari.cloud
 
 ## 🏗️ AWS Architecture
 
-![CloudNotes Architecture](Architecture/cloudnotes-architecture.png)
+!(cloudnotes-architecture.png)
 
 ## 🚀 AWS Services Used
 
