@@ -18,7 +18,8 @@ Add your AWS architecture diagram here:
 
 ```text
 ## 🏗️ AWS Architecture
-[Click here to view AWS Architecture Diagram](cloudnotes-architecture.png)
+## 🏗️ AWS Architecture
+[![CloudNotes AWS Architecture](https://github.com/sharvari-khobragde/CloudNotes-AWS-Project/blob/main/cloudnotes-architecture.png)](https://github.com/sharvari-khobragde/CloudNotes-AWS-Project/blob/main/cloudnotes-architecture.png)
 ```
 
 ## 🚀 AWS Services Used
